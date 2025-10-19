@@ -1,0 +1,239 @@
+.frame{
+    display: flex; /*讓下一層次的項目水平排列*/
+    flex: none;
+    /* width: 1550px; */
+}
+.left{
+    flex:none; /*固定配置*/
+    width: 200px;
+    font-size: 20px;
+
+}
+.right{
+    justify-content: flex-end; /*水平對齊*/
+    flex: none;
+    display: flex;
+    flex:auto; /*自動把剩下的空間填滿*/
+}
+.item{
+    flex: none; /* 固定配置 */
+    width: 50px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+
+
+.Welcome{
+    display: flex;
+    justify-content: center; /*上下排列置中*/
+    align-items: center;  /*左右排列置中*/
+    height: 250px;
+    background-color: lightblue;
+}
+
+.text{
+    width: 300px;height:40px;
+    font-size:30px ;
+    font-weight: bold; /*粗體字放大*/
+    text-align: center;
+}
+
+.Block{
+    background-color: white;
+    justify-items: center;
+    align-items: center;
+    flex: none;
+}
+
+.frame2{
+    background-color: white;
+    width: 1200px;
+    flex: none;
+    margin-left: 0px;
+    padding-left: 0px;
+    display: block;justify-content: center;
+    flex: none;
+    font-size: 20px;
+
+}
+
+
+.Bar1{
+    display: flex;
+    flex: none;
+    align-items: center;
+    font-size: 20px;
+    text-align: left;
+    background-color: rgb(149, 186, 198);
+    width: 1200px;height: 50px;
+    margin-top: 30px ;
+    margin-bottom: 0px;
+    margin-right: 0px;
+    image-rendering: pixelated;
+}
+
+.bar1-1-1{
+    padding-left: 10px;
+}
+
+.Bar2{
+    display: flex;
+    flex: none;
+    align-items: center;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.bar2-1{
+    flex: auto;
+    width: 60%;
+    background-color: rgb(149, 186, 198);
+    margin-right: 20px;
+    height:50px;
+    display: flex;
+    align-items: center;
+}
+
+.bar2-1-1{
+    padding-left: 10px;
+}
+
+.bar2-2{
+    flex: auto;
+    width: 40%;
+    height: 50px;
+    background-color: rgb(149, 186, 198);
+    display: flex;
+    align-items: center;
+}
+
+.bar2-2-1{
+    padding-left: 10px;
+}
+
+.frame3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: none;
+    width: 1200px;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 0px;
+    padding-left: 0px;
+    font-size: 20px;
+
+    
+}
+
+.lister{
+    background-color:white ;
+    color: white;
+    margin-right: 0px;
+    padding: 0px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    width: 360px;
+    height: 160px;
+    box-sizing: border-box;
+}
+
+.lister-img{
+    /* width: 100%; */
+    display: block;
+    
+}
+
+.lister-title{
+    position: absolute;
+    bottom: 0; /* 貼在圖片底部 */
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.6); /* 半透明底 */
+    padding: 10px 0;
+    font-weight: bold;
+    backdrop-filter: blur(3px); /*可選：加一點玻璃霧面感 */
+    color: black;
+    
+}
+
+
+.list{
+    background-color: white;
+    margin-left: 20px;
+    padding: 0px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    width:180px;
+    height: 160px;
+    box-sizing: border-box;
+}
+
+.list-title{
+    position: absolute;
+    bottom: 0; /* 貼在圖片底部 */
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.6); /* 半透明底 */
+    padding: 10px 0;
+    font-weight: bold;
+    backdrop-filter: blur(3px); /*可選：加一點玻璃霧面感 */
+    color: black;
+}
+
+.list-img, .lister-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* ✅ 保持比例自動裁切 */
+    display: block;
+}
+
+.star-img{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 25px;
+}
+
+.frame4{
+    display: flex;justify-content: space-between;
+    align-items: center;
+    flex: none;
+    width: 1200px;
+    background-color:white; 
+    margin-top: 20px;
+    margin-left: 0px;
+    padding-left: 0px;
+    font-size: 20px;
+}
+
+.p{
+    display: flex;
+    justify-content: center; /*上下排列置中*/
+    align-items: center;  /*左右排列置中*/
+    font-size: 20px;
+    text-align: center;
+
+    position: absolute;
+    bottom: 0; /* 貼在圖片底部 */
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.6); /* 半透明底 */
+    padding: 10px 0;
+    font-weight: bold;
+    backdrop-filter: blur(3px); /* 可選：加一點玻璃霧面感 */
+    
+}
+
+.frame3 div{
+    text-align: center;
+}
+
+.frame4 div{
+    text-align: center;
+}
+
+
+

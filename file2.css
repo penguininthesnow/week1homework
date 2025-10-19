@@ -1,0 +1,276 @@
+.body{
+    width: 600px;
+}
+
+.frame{
+    display: flex; /*讓下一層次的項目水平排列*/
+    flex: none;
+}
+.left{
+    flex:none; /*固定配置*/
+    width: 200px;
+    font-size: 20px;
+    margin-left: 10px;
+
+}
+.right{
+    justify-content: flex-end; /*水平對齊*/
+    flex: none;
+    display: flex;
+    flex: auto; /*自動把剩下的空間填滿*/
+}
+.item{
+    flex: none; /* 固定配置 */
+    width: 50px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+
+
+.Welcome{
+    display: flex;
+    justify-content: center; /*上下排列置中*/
+    align-items: center;  /*左右排列置中*/
+    height: 250px;
+    background-color: lightblue;
+}
+
+.text{
+    width: 300px;height:40px;
+    font-size:30px ;
+    font-weight: bold; /*粗體字放大*/
+    text-align: center;
+}
+
+.block{
+    display:flex
+
+}
+
+.block1{
+    background-color: white;
+    width: 5%;
+    flex: none;
+    align-items: center;
+}
+
+.block3{
+    background-color: white;
+    width: 5%;
+    flex: none;
+    align-items: center;
+}
+
+/* .block2 div{
+    
+    align-items: center;
+}   */
+
+.block2{
+    justify-content:center;
+    background-color: white;
+    width: 90%;
+    /* align-items: center; */
+    /* align-content: left; */
+    
+
+}
+
+.frame2{
+    background-color: white;
+    /* width: 1080px; */
+    padding-left: 0px;
+    display: block;justify-content: center;
+    flex: none;
+    font-size: 20px;
+    margin-top: 30px;
+
+}
+
+.Bar1{
+    display: flex;
+    flex: none;
+    background-color: white;
+}
+
+.bar1-1{
+    flex: auto;
+    width: 50%;
+    background-color: rgb(149, 186, 198);
+    margin-right: 20px;
+    height:50px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.bar1-1-1{
+    padding-left: 10px;
+}
+
+.bar1-2{
+    flex: auto;
+    width: 50%;
+    height: 50px;
+    background-color: rgb(149, 186, 198);
+    display: flex;
+    align-items: center;
+}
+
+.bar1-2-1{
+    padding-left: 10px;
+}
+
+.Bar2{
+    display: flex;
+    flex: none;
+    align-items: center;
+    font-size: 20px;
+    background-color: rgb(149, 186, 198);
+    /* width: 1080px;  */
+    height: 50px;
+    margin-top: 30px ;
+}
+
+.bar2-1-1{
+    padding-left: 10px;
+}
+
+
+.frame3{
+    display: flex;justify-content: space-between;
+    align-items: center;
+    flex: none;
+    /* width: 1080px; */
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 0px;
+    padding-left: 0px;
+    font-size: 20px;
+    
+    
+}
+
+/* .figcaption{
+    background-color: transparent;
+    color: white; 
+} */
+
+
+.list1{
+    background-color: rgb(241, 243, 242);
+    margin-right: 0px;
+    width: 25%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    box-sizing: border-box;
+    height: 150px;
+}
+
+.list2{
+    background-color: rgb(241, 243, 242);
+    margin-left: 20px;
+    width: 25%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    box-sizing: border-box;
+    height: 150px;
+}
+
+.list-title{
+    position: absolute;
+    bottom: 0; /* 貼在圖片底部 */
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.6); /* 半透明底 */
+    padding: 10px 0;
+    font-weight: bold;
+    backdrop-filter: blur(3px); /*可選：加一點玻璃霧面感 */
+    color: black;
+}
+
+.list-img{
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover;   ✅ 保持比例自動裁切 */
+    display: block;
+}
+
+.star-img{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 25px;
+}
+
+.frame4{
+    display: flex;justify-content: space-between;
+    align-items: center;
+    flex: none;
+    /* width: 1080px; */
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 0px;
+    padding-left: 0px;
+    font-size: 20px;
+}
+
+.p{
+    display: flex;
+    justify-content: center; /*上下排列置中*/
+    align-items: center;  /*左右排列置中*/
+    font-size: 20px;
+    text-align: center;
+    padding-left: 10px;
+    
+}
+
+.frame3 div{
+    text-align: center;
+}
+
+.frame4 div{
+    text-align: center;
+}
+
+.frame5{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: none;
+    background-color: white;
+    margin-top: 20px;
+    text-align: center;
+    margin-left: 0px; 
+}
+
+.listbig1{
+    font-size: 20px;
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    /* width: 360px;
+    height: 160px; */
+    box-sizing: border-box;
+    margin-right: 10px;
+}
+
+.listbig2{
+    font-size: 20px;
+    width: 50%;
+    position: relative;
+    border: 2px solid rgba(0, 0, 0, 0.3); /* 半透明邊框 */
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    align-content: space-around;
+    /* width: 360px;
+    height: 160px; */
+    box-sizing: border-box;
+    margin-left: 10px;
+}
